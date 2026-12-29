@@ -1,0 +1,20 @@
+{
+  "id": "com.dekan.cam-tool-sheet",
+  "name": "CAM Tool Sheet",
+  "version": "1.2.1",
+  "author": "Dekan",
+  "description": "Finds the tools used by this document's CAM setups and saves or prints a sheet of their sizes and cutting data.",
+  "apiVersion": 1,
+  "main": "main.js",
+  "icon": "icon.svg",
+  "permissions": ["model.read", "cam.read", "files", "print", "ui"],
+  "network": [],
+  "ui": [
+    {
+      "id": "panel",
+      "title": "CAM Tool Sheet",
+      "html": "panel.html",
+      "place": "right"
+    }
+  ]
+}
